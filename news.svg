@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>4 December 2026: World in Focus, early edition</title>
+  <desc>Five sourced news reports: Iran claims a tanker struck a mine in Hormuz; Ukraine seeks interceptors; the UN condemns an aid-site strike in Sudan; US senators question Nvidia's Huang about chips reaching China; an Australian court finds Woolworths misled shoppers. Original editorial illustrations.</desc>
+  <defs>
+    <style>
+      text { font-family: 'DejaVu Sans', sans-serif; fill: #173244; }
+      .label { font-size: 20px; font-weight: 700; letter-spacing: 1px; }
+      .headline { font-size: 36px; font-weight: 700; letter-spacing: -1px; }
+      .body { font-size: 23px; }
+      .source { font-size: 17px; fill: #536a73; }
+      .stroke { fill: none; stroke: #173244; stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+    <pattern id="paper" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="4" r="0.55" fill="#173244" opacity="0.045"/>
+      <circle cx="9" cy="10" r="0.45" fill="#173244" opacity="0.035"/>
+    </pattern>
+    <clipPath id="lead-clip"><rect x="40" y="198" width="944" height="266" rx="12"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="#f4f0e6"/>
+  <rect width="1024" height="1024" fill="url(#paper)"/>
+
+  <!-- A dated newspaper masthead, with a clear early-edition cut. -->
+  <text x="40" y="43" font-size="23" font-weight="700" letter-spacing="4">WORLD IN FOCUS</text>
+  <rect x="785" y="22" width="199" height="31" rx="3" fill="#d05b3e"/>
+  <text x="884" y="44" text-anchor="middle" font-size="18" font-weight="700" style="fill:#fff9ee">EARLY EDITION</text>
+  <text x="35" y="132" font-family="DejaVu Serif" font-size="102" font-weight="700" letter-spacing="-8">04</text>
+  <text x="190" y="98" font-size="43" font-weight="700" letter-spacing="2">DECEMBER 2026</text>
+  <text x="193" y="133" font-size="25" letter-spacing="4">FRIDAY / THE WORLD AT A GLANCE</text>
+  <path d="M40 151H984" stroke="#173244" stroke-width="3"/>
+  <text x="40" y="180" font-size="23">Conflict, technology and the cost of everyday life</text>
+
+  <!-- Lead: the ship and mine are a labelled illustration of Iran's claim. -->
+  <rect x="40" y="198" width="944" height="266" rx="12" fill="#173244"/>
+  <g clip-path="url(#lead-clip)">
+    <circle cx="884" cy="276" r="126" fill="#214755"/>
+    <path d="M665 229Q730 255 741 295T827 365T986 415" stroke="#7da3a7" stroke-width="2" fill="none" stroke-dasharray="6 9"/>
+    <path d="M645 424Q691 404 738 424T831 424T924 424T1017 424V482H645Z" fill="#245866"/>
+    <path d="M644 445Q690 429 736 445T828 445T920 445T1012 445" fill="none" stroke="#79a8ad" stroke-width="3"/>
+    <path d="M696 344H942L915 385H732Z" fill="#e4d5b9"/>
+    <path d="M732 385H915L905 398H741Z" fill="#cf674c"/>
+    <rect x="725" y="317" width="63" height="27" rx="2" fill="#fbf3df"/>
+    <rect x="738" y="306" width="34" height="12" fill="#b7c7c1"/>
+    <rect x="739" y="325" width="9" height="8" fill="#173244"/>
+    <rect x="756" y="325" width="9" height="8" fill="#173244"/>
+    <path d="M793 340V324H820V340M828 340V324H855V340M863 340V324H890V340" stroke="#839f9c" stroke-width="4" fill="none"/>
+    <path d="M776 305V279M766 290H785" stroke="#f5edda" stroke-width="3"/>
+    <path d="M854 316C835 298 853 283 850 264C877 279 863 289 877 300C876 284 892 282 886 258C917 285 903 311 890 323Z" fill="#dc7551"/>
+    <path d="M868 318C859 307 874 298 874 288C887 301 886 310 880 320Z" fill="#f7c879"/>
+    <circle cx="869" cy="413" r="14" fill="#0d222d" stroke="#d3e1d8" stroke-width="2"/>
+    <path d="M869 389V397M869 429V437M845 413H853M885 413H893M851 395L858 402M881 425L888 432M851 431L858 424M881 401L888 394" stroke="#d3e1d8" stroke-width="3"/>
+    <text x="683" y="251" font-size="18" letter-spacing="2" style="fill:#abc7c5">STRAIT OF HORMUZ</text>
+  </g>
+  <text x="61" y="235" class="label" style="fill:#edb78d">01 / MIDDLE EAST · SHIPPING</text>
+  <text x="60" y="288" font-size="43" font-weight="700" letter-spacing="-1" style="fill:#fff7e7">Iran reports a</text>
+  <text x="60" y="337" font-size="43" font-weight="700" letter-spacing="-1" style="fill:#fff7e7">tanker mine strike</text>
+  <text x="61" y="385" class="body" style="fill:#e0e8de">Tehran says a tanker hit a sea mine.</text>
+  <text x="61" y="419" font-size="20" style="fill:#acc5c4">Al Jazeera · Iranian claim, unverified</text>
+
+  <!-- Europe: interceptor missiles and a defence shield. -->
+  <rect x="40" y="486" width="460" height="217" rx="10" fill="#fffaf1" stroke="#c9cbc1" stroke-width="1.5"/>
+  <rect x="40" y="502" width="5" height="44" fill="#c9873c"/>
+  <text x="60" y="521" class="label">02 / UKRAINE</text>
+  <text x="60" y="565" class="headline">Ukraine seeks</text>
+  <text x="60" y="608" class="headline">interceptors</text>
+  <text x="60" y="652" class="body">Russian strikes intensify.</text>
+  <text x="60" y="681" class="source">Zelenskyy's appeal · Al Jazeera</text>
+  <g transform="translate(397 551)">
+    <path d="M0 25L34 9L68 25V63Q58 88 34 101Q10 88 0 63Z" fill="#dbe7e8" stroke="#173244" stroke-width="3"/>
+    <path d="M5 28L34 15L63 28V50H5Z" fill="#6e9faf"/>
+    <path d="M5 50H63V63Q54 83 34 94Q14 83 5 63Z" fill="#d6af5c"/>
+    <g transform="translate(31 21) rotate(32)">
+      <path d="M0 0L8 14V55H-8V14Z" fill="#fff9e9" stroke="#173244" stroke-width="2"/>
+      <path d="M-8 42L-16 55H16L8 42M0 60V71" stroke="#173244" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+
+  <!-- Africa: an aid compound, not a fabricated photo of the attack. -->
+  <rect x="524" y="486" width="460" height="217" rx="10" fill="#e8efeb" stroke="#b8c9c3" stroke-width="1.5"/>
+  <rect x="524" y="502" width="5" height="44" fill="#558b80"/>
+  <text x="544" y="521" class="label">03 / SUDAN · AID</text>
+  <text x="544" y="565" class="headline">UN condemns</text>
+  <text x="544" y="608" class="headline">Nyala aid strike</text>
+  <text x="544" y="652" font-size="22">No UN staff physically harmed.</text>
+  <text x="544" y="681" class="source">Guterres' response · Al Jazeera</text>
+  <g transform="translate(885 551)">
+    <path d="M-6 68H69V19L31 -2L-6 19Z" fill="#fffaf1" stroke="#173244" stroke-width="3"/>
+    <path d="M-12 20L31 -6L74 20" class="stroke"/>
+    <rect x="22" y="37" width="20" height="31" fill="#8aa9a4"/>
+    <rect x="1" y="35" width="12" height="14" fill="#b9d4d5"/>
+    <rect x="51" y="35" width="12" height="14" fill="#b9d4d5"/>
+    <path d="M73 68V-10" stroke="#173244" stroke-width="3"/>
+    <path d="M74 -8H96V13H74Z" fill="#6d9cab"/>
+    <text x="85" y="6" text-anchor="middle" font-size="10" font-weight="700" style="fill:white">UN</text>
+    <path d="M-14 77H88" stroke="#91aaa0" stroke-width="3"/>
+  </g>
+
+  <!-- Technology: a microphone questioning the cross-border chip trade. -->
+  <rect x="40" y="724" width="460" height="217" rx="10" fill="#e6ecee" stroke="#bdcbd0" stroke-width="1.5"/>
+  <rect x="40" y="740" width="5" height="44" fill="#527d94"/>
+  <text x="60" y="759" class="label">04 / US–CHINA · TECHNOLOGY</text>
+  <text x="60" y="803" class="headline">Huang grilled</text>
+  <text x="60" y="846" class="headline">over AI chips</text>
+  <text x="60" y="890" font-size="21">US senators question exports to China.</text>
+  <text x="60" y="919" class="source">Nvidia's CEO testifies · CNA / AFP</text>
+  <g transform="translate(400 790)">
+    <path d="M-4 19V12M11 19V12M26 19V12M41 19V12M56 19V12M-4 73V80M11 73V80M26 73V80M41 73V80M56 73V80M-18 30H-10M-18 45H-10M-18 60H-10M62 30H70M62 45H70M62 60H70" stroke="#537780" stroke-width="4"/>
+    <rect x="-10" y="19" width="72" height="54" rx="5" fill="#173244"/>
+    <text x="26" y="55" text-anchor="middle" font-size="27" font-weight="700" style="fill:#fff5df">AI</text>
+    <rect x="46" y="-2" width="15" height="29" rx="7" fill="#d27455" stroke="#173244" stroke-width="2"/>
+    <path d="M42 13V21Q53 35 65 21V13M53 32V43M45 43H61" fill="none" stroke="#173244" stroke-width="3"/>
+  </g>
+
+  <!-- Oceania: an original grocery discount label and shopping basket. -->
+  <rect x="524" y="724" width="460" height="217" rx="10" fill="#f2e8d8" stroke="#d0c4b0" stroke-width="1.5"/>
+  <rect x="524" y="740" width="5" height="44" fill="#b88341"/>
+  <text x="544" y="759" class="label">05 / AUSTRALIA · CONSUMERS</text>
+  <text x="544" y="803" class="headline">Woolworths</text>
+  <text x="544" y="846" class="headline">misled shoppers</text>
+  <text x="544" y="890" font-size="22">Federal court: illusory discounts.</text>
+  <text x="544" y="919" class="source">Friday's judgment · The Guardian</text>
+  <g transform="translate(899 790)">
+    <path d="M-17 27H64L54 71H-7Z" fill="#d5bd86" stroke="#173244" stroke-width="3"/>
+    <path d="M-6 26L9 5M52 26L38 5M5 37L10 62M24 37V62M43 37L38 62" class="stroke"/>
+    <path d="M41 -8L64 -1L70 20L47 40L25 18Z" fill="#d67855" stroke="#173244" stroke-width="2.5"/>
+    <circle cx="55" cy="5" r="3" fill="#f8f0de"/>
+    <path d="M37 15L59 26M38 27L57 12" stroke="#fff7e7" stroke-width="3"/>
+    <path d="M-17 84H64" stroke="#ad9270" stroke-width="3"/>
+  </g>
+
+  <path d="M40 961H984" stroke="#173244" stroke-width="1.5"/>
+  <text x="40" y="985" font-size="20" font-weight="700">REPORTS AT 00:25 UTC · 4 DECEMBER 2026</text>
+  <text x="40" y="1010" font-size="17" style="fill:#536a73">Original illustrations · Sources: Al Jazeera, CNA, The Guardian · Early edition</text>
+</svg>
